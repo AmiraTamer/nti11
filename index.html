@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Productivity Hub</h1> <br>
+        <p>Manage your Tasks and recipes in one place</p>
+    </header>
+
+    <div class="home">
+        <div class="f-table">
+            <table cellpadding="5" cellspacing="10">
+                <caption style="font-size: 20px;"><b>Task Management</b></caption> <br>
+
+                <tbody>
+
+                    <tr>
+
+                        <td><button onclick="showTasks()" style="background-color: aquamarine;">Veiw All Tasks</button></td>
+                        <td><button onclick="addTask()" style="background-color: rgb(10, 102, 206);">Add New Task</button></td>
+                    </tr>
+                    <tr>
+
+                        <td><button onclick="taskcompleted()" style="background-color: rgb(205, 124, 235);">complete Task</button></td>
+                        <td><button onclick="taskdeleted()" style="background-color: rgb(174, 7, 157);">delete Task</button></td>
+                    </tr>
+                    <tr>
+
+                        <td><button onclick="function5()" style="background-color: rgb(90, 19, 54);">Task statistics</button></td>
+
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+
+        <div class="s-table">
+            <table cellpadding="5" cellspacing="10">
+                <caption style="font-size: 20px;"><b>Recipe Management</b></caption> <br>
+
+                <tbody>
+
+                    <tr>
+
+                        <td><button onclick="showRecipes()" style="background-color: rgb(255, 127, 127);">Veiw All Recipes</button></td>
+                        <td><button onclick="addRecipe()" style="background-color: rgb(134, 243, 186);">Add New Recipe</button></td>
+                    </tr>
+                    <tr>
+
+                        <td>
+                            <button onclick="searchRecipe()" style="background-color: rgb(29, 88, 3);">Search Recipe</button>
+                        </td>
+                        <td><button onclick="showRandomRecipe()" style="background-color: rgb(194, 94, 7)">Random Recipe</button></td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

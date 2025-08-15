@@ -1,0 +1,43 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    width: 100%;
+    text-align: center;
+    margin: 70px 0px;
+    h1 {
+        color: rgb(19, 13, 13);
+        font-size: 25px;
+    }
+    p {
+        color: gray;
+    }
+}
+
+.home {
+    width: 90%;
+    margin: auto;
+}
+
+.f-table {
+    margin: auto;
+    background-color: antiquewhite;
+    width: 50%;
+}
+
+table {
+    margin: auto;
+    width: 100%;
+    text-align: center;
+}
+
+td {
+    background-color: aquamarine;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+}
